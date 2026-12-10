@@ -43,7 +43,7 @@ HwaMei-Privacy is the first de-identification task for Chinese electronic medica
 
 The released data have been manually *de-identified*. Specifically, we have carefully replaced the protected health information (PHI) mentions by realistic *surrogates* (Stubbs et al., 2015). For example, all the person names are replaced by combinations of randomly sampled family and given names, where the sampling accords to the frequencies reported by National Bureau of Statistics of China. All the locations are replaced by randomly sampled addresses in China. (In other words, all the PHI mentions are *fake* in the released data.) Such process preserves the usability of our data and prevent PHI leak simultaneously. 
 
-HwaMei-Privacy is available upon request. Please visit this [link](http://47.99.121.158:8000), sign and upload the data use agreement. Please strictly abide by the terms of the agreement. Contact liuyiyang@ucas.ac.cn if you need help. 
+HwaMei-Privacy is available upon request. Please download and sign [the data use agreement](Agreement/HwaMei-Privacy Data Use Agreement 1.0.pdf), and email the signed copy to liuyiyang@ucas.ac.cn. Please strictly abide by the terms of the agreement. Contact liuyiyang@ucas.ac.cn if you need help. 
 
 * Then put the datasets at [./scripts/data/].
 ## Running the Code
